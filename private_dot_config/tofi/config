@@ -1,0 +1,10 @@
+background-color = #000000
+text-color = #ffffff
+input-color = #ffffff
+prompt-color = #ffffff
+default-result-color = #ffffff
+alternate-result-color = #ffffff
+selection-color = #ffffff
+selection-match-color = #ffffff
+border-width = 0
+outline-width = 0

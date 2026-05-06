@@ -1,0 +1,25 @@
+* {
+    font-family: JetBrainsMono Nerd Font;
+    background: transparent;
+    color: #ffffff
+}
+
+#workspaces {
+    margin: 0px 5px 0px 5px;
+}
+
+#workspaces button {
+    padding: 0px 5px;
+    margin: 0px 2px;
+    color: #b4b4b4;
+    background: transparent;
+}
+
+#workspaces button.focused {
+    border : 1px solid #b4b4b4;
+}
+
+#battery, #custom-spotify, #mode, #cpu, #memory, #network, #pulseaudio, #idle_inhibitor, #backlight, #clock {
+    margin:     0px 10px 0px 10px;
+    min-width:  5px;
+}
