@@ -1,0 +1,172 @@
+format = """
+$directory\
+$git_branch\
+$git_status\
+$gradle\
+$java\
+$nodejs\
+$fill\
+$time\
+$battery\
+\n$character
+"""
+add_newline = false
+
+palette = "dark"
+
+[palettes.dark]
+success_fg = "green"
+error_fg = "red"
+fg_1 = "015"
+bg_1 = "000"
+
+[character]
+success_symbol = "[➜](bold green)"
+error_symbol = "[✗](bold red)"
+vimcmd_symbol = "[➜](bold yellow)"
+
+# ----------battery----------
+[battery]
+disabled = false
+format = "[$percentage$symbol]($style)"
+full_symbol = "󰁹"
+charging_symbol = "󰂄"
+discharging_symbol = "󰂃"
+unknown_symbol = "󰂑"
+empty_symbol = "󰂎"
+
+[[battery.display]]
+threshold = 100
+style = "fg:fg_1"
+
+[[battery.display]]
+threshold = 15
+style = "red"
+
+[username]
+show_always = false
+format = "[$user]($style) "
+style_user = "bold cyan"
+
+[hostname]
+ssh_only = true
+format = "on [$hostname]($style) "
+style = "bold dimmed"
+
+[directory]
+format = "[$path]($style)  "
+style = "bold blue"
+truncation_length = 3
+truncate_to_repo = true
+
+[directory.substitutions]
+"Downloads" = " "
+
+# --------git---------
+[git_branch]
+format = "[$symbol $branch]($style) "
+symbol = ""
+style = "bold purple"
+
+[git_status]
+format = "[$all_status$ahead_behind]($style) "
+style = "bold red"
+modified = "!${count}"
+staged = "+${count}"
+untracked = "?${count}"
+deleted = "x${count}"
+renamed = "»${count}"
+stashed = "${count}"
+ahead = "⇡${count}"
+behind = "⇣${count}"
+diverged = "⇕⇡${ahead_count}⇣${behind_count}"
+
+# --------time--------
+[time]
+disabled = false
+time_format = "%R"
+style = "fg:fg_1"
+format = "[$time]($style)  "
+
+# ---------toolchains---------
+[bun]
+symbol = " "
+style = "fg:fg_1"
+format = "[$symbol$version]($style) "
+
+[golang]
+symbol = " "
+style = "fg:fg_1"
+format = "[$symbol$version]($style) "
+version_format = "${major}"
+
+[gradle]
+symbol = " "
+style = "fg:fg_1"
+format = "[$symbol$version]($style) "
+version_format = "${major}"
+
+[java]
+symbol = " "
+style = "fg:fg_1"
+format = "[$symbol$version]($style) "
+version_format = "${major}"
+
+[kotlin]
+symbol = " "
+style = "fg:fg_1"
+format = "[$symbol$version]($style) "
+version_format = "${major}"
+
+[lua]
+symbol = " "
+style = "fg:fg_1"
+format = "[$symbol$version]($style) "
+version_format = "${major}"
+
+[maven]
+symbol = " "
+style = "fg:fg_1"
+format = "[$symbol$version]($style) "
+version_format = "${major}"
+
+[mise]
+symbol = "󰰏 "
+style = "fg:fg_1"
+format = "[$symbol$version]($style) "
+version_format = "${major}"
+
+[nodejs]
+symbol = " "
+style = "fg:fg_1"
+format = "[$symbol$version]($style) "
+version_format = "${major}"
+
+[python]
+symbol = " "
+style = "fg:fg_1"
+format = "[$symbol$version]($style) "
+version_format = "${major}"
+
+[rust]
+symbol = "󱘗 "
+style = "fg:fg_1"
+format = "[$symbol$version]($style) "
+version_format = "${major}"
+
+# ---------containers---------
+[container]
+symbol = " "
+style = "fg:fg_1"
+format = "[$symbol$context$path ]($style) "
+
+[docker_context]
+symbol = " "
+style = "fg:fg_1"
+format = "[$symbol$context$path ]($style) "
+
+[gcloud]
+disabled = false
+symbol = "󱇶 "
+style = "fg:fg_1"
+format = "[$symbol$context$path ]($style) "
